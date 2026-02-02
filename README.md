@@ -114,6 +114,10 @@ Customers speak naturally, and Lex uses generative AI to understand their intent
 ### Self-Service Flow
 ![Self-Service Architecture](docs/images/architecture-diagram-1.png)
 
+### Video of Self-Service Flow
+
+https://github.com/user-attachments/assets/2ae4050c-4207-4d87-b702-34578244f258 
+
 ### Agent Screenpop Flow
 The system performs policy lookups and passes contact attributes to a Connect workspace view that prepopulates the Jutro application for agents. The view builds the app path dynamically based on customer data and launches the appropriate Guidewire interface:
 
@@ -122,6 +126,11 @@ The system performs policy lookups and passes contact attributes to a Connect wo
 ![Sample Jutro Application](docs/images/sample-jutro-app.png)
 
 **Note**: To implement this screenpop functionality, you'll need to create a third-party application in your Connect instance that can receive contact attributes and construct the appropriate Jutro app URLs.
+
+
+### Video of Screen-Pop Flow
+
+[https://github.com/user-attachments/assets/2ae4050c-4207-4d87-b702-34578244f258](https://github.com/user-attachments/assets/43dc6add-8e67-4b8f-bdb2-d6fbfd18fbf2)
 
 #### How the Screenpop AppPath Works
 
