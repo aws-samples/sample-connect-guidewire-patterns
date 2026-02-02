@@ -1,0 +1,455 @@
+{
+  "Version": "2019-10-30",
+  "StartAction": "1b7dd22d-0bb1-44d3-801b-0fb5d84fbac8",
+  "Metadata": {
+    "entryPointPosition": {
+      "x": 40,
+      "y": 40
+    },
+    "ActionMetadata": {
+      "5deb374d-9153-4c79-8d7f-bbc746ef42c6": {
+        "position": {
+          "x": 80.8,
+          "y": 283.2
+        },
+        "children": [
+          "fbd647d8-5315-4472-a1aa-86c58631c68a"
+        ],
+        "parameters": {
+          "WisdomAssistantArn": {
+            "displayName": "${WisdomAssistantArn}"
+          }
+        },
+        "fragments": {
+          "SetContactData": "fbd647d8-5315-4472-a1aa-86c58631c68a"
+        }
+      },
+      "fbd647d8-5315-4472-a1aa-86c58631c68a": {
+        "position": {
+          "x": 80.8,
+          "y": 283.2
+        },
+        "dynamicParams": []
+      },
+      "e8c594ec-4be3-45be-8568-b743c4d685ab": {
+        "position": {
+          "x": 2573.6,
+          "y": 181.6
+        }
+      },
+      "34e22480-c100-4056-9fcd-3214bb69dd39": {
+        "position": {
+          "x": 2412,
+          "y": -86.4
+        }
+      },
+      "a6da8923-4676-4307-bf26-e66b7125d820": {
+        "position": {
+          "x": 2143.2,
+          "y": -124.8
+        },
+        "parameters": {
+          "QueueId": {
+            "value": "${BasicQueueArn}"
+          }
+        },
+        "queue": {
+          "text": "InsuranceQueue"
+        }
+      },
+      "d5664fe5-2a10-4fcc-9834-ced7a089f26e": {
+        "position": {
+          "x": 1773.6,
+          "y": -61.6
+        },
+        "parameters": {
+          "EventHooks": {
+            "DefaultAgentUI": {
+              "displayName": "${ScreenpopContactFlowArn}"
+            }
+          }
+        }
+      },
+      "5821b304-c9bb-4c9c-81f0-ba51e142409f": {
+        "position": {
+          "x": 880.8,
+          "y": 57.6
+        },
+        "parameters": {
+          "LambdaFunctionARN": {
+            "value": "${PolicyLookupScreenpopLambdaArn}"
+          }
+        },
+        "dynamicMetadata": {}
+      },
+      "b680d6dd-29b1-4bb0-ad6e-40ed6f473c96": {
+        "position": {
+          "x": 587.2,
+          "y": 84
+        },
+        "parameters": {
+          "TextToSpeechVoice": {
+            "languageCode": "en-US"
+          }
+        },
+        "overrideConsoleVoice": true
+      },
+      "ff3d221d-98f1-41bf-bff9-95620276aa37": {
+        "position": {
+          "x": 330.4,
+          "y": 264
+        }
+      },
+      "1b7dd22d-0bb1-44d3-801b-0fb5d84fbac8": {
+        "position": {
+          "x": 191.2,
+          "y": 68
+        }
+      },
+      "74803ae3-1b3c-4d22-ad79-aba08c943fb3": {
+        "position": {
+          "x": 1360,
+          "y": 4.8
+        },
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "a7ef4c79-41d7-4684-b125-b6874d18a5cf",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "1"
+          }
+        ]
+      },
+      "fb283714-32ff-4e49-8626-bffd77bf360b": {
+        "position": {
+          "x": 1077.6,
+          "y": 260
+        },
+        "parameters": {
+          "Attributes": {
+            "customerName": {
+              "useDynamic": true
+            },
+            "policyNumber": {
+              "useDynamic": true
+            },
+            "primaryInsuredId": {
+              "useDynamic": true
+            },
+            "customerLastName": {
+              "useDynamic": true
+            },
+            "contactNumber": {
+              "useDynamic": true
+            },
+            "street": {
+              "useDynamic": true
+            },
+            "city": {
+              "useDynamic": true
+            },
+            "state": {
+              "useDynamic": true
+            },
+            "postalCode": {
+              "useDynamic": true
+            },
+            "vcity": {
+              "useDynamic": true
+            },
+            "vstreet": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicParams": [
+          "customerName",
+          "policyNumber",
+          "primaryInsuredId",
+          "customerLastName",
+          "contactNumber",
+          "street",
+          "city",
+          "state",
+          "postalCode",
+          "vcity",
+          "vstreet"
+        ]
+      },
+      "5bb93a2e-e0ef-4740-84ef-49f9a7a37456": {
+        "position": {
+          "x": 1467.2,
+          "y": 268
+        },
+        "dynamicParams": []
+      }
+    },
+    "Annotations": [],
+    "name": "MCS-Demo-Flow-ScreenPop-NoShow-View",
+    "description": "",
+    "type": "contactFlow",
+    "status": "PUBLISHED",
+    "hash": {}
+  },
+  "Actions": [
+    {
+      "Parameters": {
+        "WisdomAssistantArn": "${WisdomAssistantArn}"
+      },
+      "Identifier": "5deb374d-9153-4c79-8d7f-bbc746ef42c6",
+      "Type": "CreateWisdomSession",
+      "Transitions": {
+        "NextAction": "fbd647d8-5315-4472-a1aa-86c58631c68a",
+        "Errors": [
+          {
+            "NextAction": "ff3d221d-98f1-41bf-bff9-95620276aa37",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "WisdomSessionArn": "$.Wisdom.SessionArn"
+      },
+      "Identifier": "fbd647d8-5315-4472-a1aa-86c58631c68a",
+      "Type": "UpdateContactData",
+      "Transitions": {
+        "NextAction": "ff3d221d-98f1-41bf-bff9-95620276aa37",
+        "Errors": [
+          {
+            "NextAction": "ff3d221d-98f1-41bf-bff9-95620276aa37",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "e8c594ec-4be3-45be-8568-b743c4d685ab",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {},
+      "Identifier": "34e22480-c100-4056-9fcd-3214bb69dd39",
+      "Type": "TransferContactToQueue",
+      "Transitions": {
+        "NextAction": "e8c594ec-4be3-45be-8568-b743c4d685ab",
+        "Errors": [
+          {
+            "NextAction": "e8c594ec-4be3-45be-8568-b743c4d685ab",
+            "ErrorType": "QueueAtCapacity"
+          },
+          {
+            "NextAction": "e8c594ec-4be3-45be-8568-b743c4d685ab",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "QueueId": "${BasicQueueArn}"
+      },
+      "Identifier": "a6da8923-4676-4307-bf26-e66b7125d820",
+      "Type": "UpdateContactTargetQueue",
+      "Transitions": {
+        "NextAction": "34e22480-c100-4056-9fcd-3214bb69dd39",
+        "Errors": [
+          {
+            "NextAction": "34e22480-c100-4056-9fcd-3214bb69dd39",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "EventHooks": {
+          "DefaultAgentUI": "${ScreenpopContactFlowArn}"
+        }
+      },
+      "Identifier": "d5664fe5-2a10-4fcc-9834-ced7a089f26e",
+      "Type": "UpdateContactEventHooks",
+      "Transitions": {
+        "NextAction": "a6da8923-4676-4307-bf26-e66b7125d820",
+        "Errors": [
+          {
+            "NextAction": "a6da8923-4676-4307-bf26-e66b7125d820",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LambdaFunctionARN": "${PolicyLookupScreenpopLambdaArn}",
+        "InvocationTimeLimitSeconds": "8",
+        "InvocationType": "SYNCHRONOUS",
+        "ResponseValidation": {
+          "ResponseType": "STRING_MAP"
+        }
+      },
+      "Identifier": "5821b304-c9bb-4c9c-81f0-ba51e142409f",
+      "Type": "InvokeLambdaFunction",
+      "Transitions": {
+        "NextAction": "fb283714-32ff-4e49-8626-bffd77bf360b",
+        "Errors": [
+          {
+            "NextAction": "74803ae3-1b3c-4d22-ad79-aba08c943fb3",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "TextToSpeechVoice": "Matthew",
+        "TextToSpeechEngine": "Generative",
+        "TextToSpeechStyle": "None"
+      },
+      "Identifier": "b680d6dd-29b1-4bb0-ad6e-40ed6f473c96",
+      "Type": "UpdateContactTextToSpeechVoice",
+      "Transitions": {
+        "NextAction": "5821b304-c9bb-4c9c-81f0-ba51e142409f",
+        "Errors": [
+          {
+            "NextAction": "5821b304-c9bb-4c9c-81f0-ba51e142409f",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "RecordingBehavior": {
+          "RecordedParticipants": [
+            "Agent",
+            "Customer"
+          ],
+          "IVRRecordingBehavior": "Enabled"
+        },
+        "AnalyticsBehavior": {
+          "Enabled": "True",
+          "AnalyticsLanguage": "en-US",
+          "AnalyticsRedactionBehavior": "Disabled",
+          "AnalyticsRedactionResults": "RedactedAndOriginal",
+          "ChannelConfiguration": {
+            "Chat": {
+              "AnalyticsModes": []
+            },
+            "Voice": {
+              "AnalyticsModes": [
+                "RealTime"
+              ]
+            }
+          },
+          "SummaryConfiguration": {
+            "SummaryModes": [
+              "PostContact"
+            ]
+          },
+          "SentimentConfiguration": {
+            "Enabled": "True"
+          }
+        }
+      },
+      "Identifier": "ff3d221d-98f1-41bf-bff9-95620276aa37",
+      "Type": "UpdateContactRecordingBehavior",
+      "Transitions": {
+        "NextAction": "b680d6dd-29b1-4bb0-ad6e-40ed6f473c96"
+      }
+    },
+    {
+      "Parameters": {
+        "FlowLoggingBehavior": "Enabled"
+      },
+      "Identifier": "1b7dd22d-0bb1-44d3-801b-0fb5d84fbac8",
+      "Type": "UpdateFlowLoggingBehavior",
+      "Transitions": {
+        "NextAction": "5deb374d-9153-4c79-8d7f-bbc746ef42c6"
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.multipolicy"
+      },
+      "Identifier": "74803ae3-1b3c-4d22-ad79-aba08c943fb3",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "d5664fe5-2a10-4fcc-9834-ced7a089f26e",
+        "Conditions": [
+          {
+            "NextAction": "d5664fe5-2a10-4fcc-9834-ced7a089f26e",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "1"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "d5664fe5-2a10-4fcc-9834-ced7a089f26e",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "customerName": "$.External.vcustomerFirstName",
+          "customerFirstName": "$.External.customerFirstName",
+          "policyNumber": "$.External.policyNumber",
+          "primaryInsuredId": "$.External.primaryInsuredId",
+          "customerLastName": "$.External.vcustomerLastName",
+          "contactNumber": "$.External.contactNumber",
+          "street": "$.External.street",
+          "city": "$.External.city",
+          "state": "$.External.vstate",
+          "postalCode": "$.External.vpostalCode",
+          "vcity": "$.External.vcity",
+          "vstreet": "$.External.vstreet"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "fb283714-32ff-4e49-8626-bffd77bf360b",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "5bb93a2e-e0ef-4740-84ef-49f9a7a37456",
+        "Errors": [
+          {
+            "NextAction": "5bb93a2e-e0ef-4740-84ef-49f9a7a37456",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "AppPath": "/file-claim?firstName=$.Attributes.customerFirstName&lastName=$.Attributes.customerLastName&contactNumber=$.Attributes.contactNumber&street=$.Attributes.vstreet&city=$.Attributes.vcity&state=$.Attributes.state&postalCode=$.Attributes.postalCode"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "5bb93a2e-e0ef-4740-84ef-49f9a7a37456",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "74803ae3-1b3c-4d22-ad79-aba08c943fb3",
+        "Errors": [
+          {
+            "NextAction": "74803ae3-1b3c-4d22-ad79-aba08c943fb3",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+# CDK
+cdk.out/
+*.js
+*.d.ts
+!jest.config.js
+cdk.context.json
+
+# Dependencies
+node_modules/
+
+# Configuration (contains credentials!)
+config.json
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Testing
+coverage/
+.pytest_cache/
+
+# Secrets (if using local secrets)
+secrets.json
+credentials.json
+
+# Build artifacts
+dist/
+build/

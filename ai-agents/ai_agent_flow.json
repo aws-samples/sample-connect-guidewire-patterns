@@ -1,0 +1,442 @@
+{
+  "Version": "2019-10-30",
+  "StartAction": "cd292931-9771-420a-9941-57237e7063b7",
+  "Metadata": {
+    "entryPointPosition": {
+      "x": 40,
+      "y": 40
+    },
+    "ActionMetadata": {
+      "Conversational AI": {
+        "position": {
+          "x": 559.2,
+          "y": 258.4
+        },
+        "isFriendlyName": true,
+        "children": [
+          "Conversational AI-VQCLpTZ7aJ",
+          "Conversational AI-JFf9fLTpM2"
+        ],
+        "parameters": {
+          "WisdomAssistantArn": {
+            "useAIAgentDropdown": true,
+            "aiAgentName": "guidewire",
+            "aiAgentVersionArn": "arn:aws:wisdom:us-west-2:754419183076:ai-agent/c861814b-135d-4702-b8bc-21a21d2a3605/49103710-6ffa-4ec9-8b25-1178e125f547:$LATEST"
+          }
+        },
+        "fragments": {
+          "SetContactData": "Conversational AI-VQCLpTZ7aJ"
+        },
+        "useAIAgentDropdown": true,
+        "aiAgentName": "guidewire",
+        "aiAgentVersionArn": "arn:aws:wisdom:us-west-2:754419183076:ai-agent/c861814b-135d-4702-b8bc-21a21d2a3605/49103710-6ffa-4ec9-8b25-1178e125f547:$LATEST"
+      },
+      "Conversational AI-VQCLpTZ7aJ": {
+        "position": {
+          "x": 559.2,
+          "y": 258.4
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Conversational AI-JFf9fLTpM2": {
+        "position": {
+          "x": 559.2,
+          "y": 258.4
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "LexV2Bot": {
+            "AliasArn": {
+              "displayName": "TestBotAlias",
+              "useLexBotDropdown": true,
+              "lexV2BotName": "GuidewireBot"
+            }
+          }
+        },
+        "dynamicMetadata": {
+          "x-amz-lex:q-in-connect:ai-agent-arn": false
+        },
+        "useLexBotDropdown": true,
+        "lexV2BotName": "GuidewireBot",
+        "lexV2BotAliasName": "TestBotAlias",
+        "conditionMetadata": []
+      },
+      "140497b6-a82d-429f-948f-9759370df17b": {
+        "position": {
+          "x": 2277.6,
+          "y": 201.6
+        }
+      },
+      "4c4c06ec-049c-481f-9a73-647e8200cc78": {
+        "position": {
+          "x": 1988.8,
+          "y": 136.8
+        }
+      },
+      "b9bbbc48-19d8-4338-ae4b-d4124b45d1e7": {
+        "position": {
+          "x": 840,
+          "y": 780
+        }
+      },
+      "0d7319e1-4c52-4ad0-bdfd-31bdf3f04fbb": {
+        "position": {
+          "x": 280,
+          "y": 520
+        }
+      },
+      "0b2bb813-d791-4afc-88d3-88ed83b235b8": {
+        "position": {
+          "x": 560,
+          "y": 520
+        }
+      },
+      "2924e831-cff0-4718-b711-d769d101c060": {
+        "position": {
+          "x": 1704.8,
+          "y": 136.8
+        },
+        "parameters": {
+          "QueueId": {
+            "displayName": "BasicQueue"
+          }
+        },
+        "queue": {
+          "text": "BasicQueue"
+        }
+      },
+      "Check If Escalated": {
+        "position": {
+          "x": 880.8,
+          "y": 208
+        },
+        "isFriendlyName": true,
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "bdaa17b9-c0ab-4e15-835e-3715b258c16b",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "Escalate"
+          }
+        ]
+      },
+      "021f0f05-34e2-4377-8b72-30071e5f2244": {
+        "position": {
+          "x": 1433.6,
+          "y": 138.4
+        },
+        "parameters": {
+          "EventHooks": {
+            "DefaultAgentUI": {
+              "displayName": "Agent Screen Pop"
+            }
+          }
+        }
+      },
+      "10c3e6ad-160c-4419-a9e2-d87a5d7ca582": {
+        "position": {
+          "x": 1172,
+          "y": 151.2
+        },
+        "parameters": {
+          "Attributes": {
+            "escalationReason": {
+              "useDynamic": true
+            },
+            "escalationSummary": {
+              "useDynamic": true
+            },
+            "customerIntent": {
+              "useDynamic": true
+            },
+            "sentiment": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicParams": [
+          "escalationReason",
+          "escalationSummary",
+          "customerIntent",
+          "sentiment"
+        ]
+      },
+      "1763b77d-e6c9-4be6-ab3a-2d925ee45363": {
+        "position": {
+          "x": 280,
+          "y": 260
+        },
+        "parameters": {
+          "TextToSpeechVoice": {
+            "languageCode": "en-US"
+          }
+        },
+        "overrideConsoleVoice": false
+      },
+      "cd292931-9771-420a-9941-57237e7063b7": {
+        "position": {
+          "x": -34.4,
+          "y": 181.6
+        }
+      }
+    },
+    "Annotations": [
+      {
+        "type": "default",
+        "id": "b90daba5-f019-445e-baac-7fc71948f1fa",
+        "content": "Change the Lex bot in this block to be the Lex bot and alias in your account.\n",
+        "actionId": "Conversational AI",
+        "isFolded": true,
+        "position": {
+          "x": 711.5,
+          "y": 531
+        },
+        "size": {
+          "height": 295,
+          "width": 300
+        }
+      }
+    ],
+    "name": "PLACEHOLDER",
+    "description": "",
+    "type": "contactFlow",
+    "status": "SAVED",
+    "hash": {}
+  },
+  "Actions": [
+    {
+      "Parameters": {
+        "WisdomAssistantArn": "arn:aws:wisdom:us-west-2:754419183076:assistant/c861814b-135d-4702-b8bc-21a21d2a3605"
+      },
+      "Identifier": "Conversational AI",
+      "Type": "CreateWisdomSession",
+      "Transitions": {
+        "NextAction": "Conversational AI-VQCLpTZ7aJ",
+        "Errors": [
+          {
+            "NextAction": "0b2bb813-d791-4afc-88d3-88ed83b235b8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "WisdomSessionArn": "$.Wisdom.SessionArn"
+      },
+      "Identifier": "Conversational AI-VQCLpTZ7aJ",
+      "Type": "UpdateContactData",
+      "Transitions": {
+        "NextAction": "Conversational AI-JFf9fLTpM2",
+        "Errors": [
+          {
+            "NextAction": "0b2bb813-d791-4afc-88d3-88ed83b235b8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "Hi thanks for calling RufusInsurance. For security purposes can you confirm the number you are calling from is connected to a policy you hold? ",
+        "LexV2Bot": {
+          "AliasArn": "arn:aws:lex:us-west-2:754419183076:bot-alias/1XOFC6OTGU/TSTALIASID"
+        },
+        "LexSessionAttributes": {
+          "x-amz-lex:q-in-connect:ai-agent-arn": "arn:aws:wisdom:us-west-2:754419183076:ai-agent/c861814b-135d-4702-b8bc-21a21d2a3605/49103710-6ffa-4ec9-8b25-1178e125f547:$LATEST"
+        }
+      },
+      "Identifier": "Conversational AI-JFf9fLTpM2",
+      "Type": "ConnectParticipantWithLexBot",
+      "Transitions": {
+        "NextAction": "0b2bb813-d791-4afc-88d3-88ed83b235b8",
+        "Errors": [
+          {
+            "NextAction": "Check If Escalated",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "0b2bb813-d791-4afc-88d3-88ed83b235b8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "140497b6-a82d-429f-948f-9759370df17b",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {},
+      "Identifier": "4c4c06ec-049c-481f-9a73-647e8200cc78",
+      "Type": "TransferContactToQueue",
+      "Transitions": {
+        "NextAction": "140497b6-a82d-429f-948f-9759370df17b",
+        "Errors": [
+          {
+            "NextAction": "140497b6-a82d-429f-948f-9759370df17b",
+            "ErrorType": "QueueAtCapacity"
+          },
+          {
+            "NextAction": "140497b6-a82d-429f-948f-9759370df17b",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "b9bbbc48-19d8-4338-ae4b-d4124b45d1e7",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "Text": "Error setting voice."
+      },
+      "Identifier": "0d7319e1-4c52-4ad0-bdfd-31bdf3f04fbb",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "b9bbbc48-19d8-4338-ae4b-d4124b45d1e7",
+        "Errors": [
+          {
+            "NextAction": "b9bbbc48-19d8-4338-ae4b-d4124b45d1e7",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "Lex error"
+      },
+      "Identifier": "0b2bb813-d791-4afc-88d3-88ed83b235b8",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "b9bbbc48-19d8-4338-ae4b-d4124b45d1e7",
+        "Errors": [
+          {
+            "NextAction": "b9bbbc48-19d8-4338-ae4b-d4124b45d1e7",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "QueueId": "arn:aws:connect:us-west-2:754419183076:instance/ceed4e84-09e8-462e-8e8c-fb376ee02551/queue/ac6844bc-df48-4905-ab8c-ca4ea1987ea8"
+      },
+      "Identifier": "2924e831-cff0-4718-b711-d769d101c060",
+      "Type": "UpdateContactTargetQueue",
+      "Transitions": {
+        "NextAction": "4c4c06ec-049c-481f-9a73-647e8200cc78",
+        "Errors": [
+          {
+            "NextAction": "4c4c06ec-049c-481f-9a73-647e8200cc78",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.Lex.SessionAttributes.Tool"
+      },
+      "Identifier": "Check If Escalated",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "b9bbbc48-19d8-4338-ae4b-d4124b45d1e7",
+        "Conditions": [
+          {
+            "NextAction": "10c3e6ad-160c-4419-a9e2-d87a5d7ca582",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "Escalate"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "b9bbbc48-19d8-4338-ae4b-d4124b45d1e7",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "EventHooks": {
+          "DefaultAgentUI": "arn:aws:connect:us-west-2:754419183076:instance/ceed4e84-09e8-462e-8e8c-fb376ee02551/contact-flow/63ee397c-3de2-40c5-ab0a-cee23d917b04"
+        }
+      },
+      "Identifier": "021f0f05-34e2-4377-8b72-30071e5f2244",
+      "Type": "UpdateContactEventHooks",
+      "Transitions": {
+        "NextAction": "2924e831-cff0-4718-b711-d769d101c060",
+        "Errors": [
+          {
+            "NextAction": "2924e831-cff0-4718-b711-d769d101c060",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "escalationReason": "$.Lex.SessionAttributes.escalationReason",
+          "escalationSummary": "$.Lex.SessionAttributes.escalationSummary",
+          "customerIntent": "$.Lex.SessionAttributes.customerIntent",
+          "sentiment": "$.Lex.SessionAttributes.sentiment"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "10c3e6ad-160c-4419-a9e2-d87a5d7ca582",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "021f0f05-34e2-4377-8b72-30071e5f2244",
+        "Errors": [
+          {
+            "NextAction": "021f0f05-34e2-4377-8b72-30071e5f2244",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "TextToSpeechVoice": "Matthew"
+      },
+      "Identifier": "1763b77d-e6c9-4be6-ab3a-2d925ee45363",
+      "Type": "UpdateContactTextToSpeechVoice",
+      "Transitions": {
+        "NextAction": "Conversational AI",
+        "Errors": [
+          {
+            "NextAction": "0d7319e1-4c52-4ad0-bdfd-31bdf3f04fbb",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "FlowLoggingBehavior": "Enabled"
+      },
+      "Identifier": "cd292931-9771-420a-9941-57237e7063b7",
+      "Type": "UpdateFlowLoggingBehavior",
+      "Transitions": {
+        "NextAction": "1763b77d-e6c9-4be6-ab3a-2d925ee45363"
+      }
+    }
+  ]
+}

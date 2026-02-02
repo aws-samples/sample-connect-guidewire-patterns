@@ -1,0 +1,135 @@
+{
+  "Version": "2019-10-30",
+  "StartAction": "1b7dd22d-0bb1-44d3-801b-0fb5d84fbac8",
+  "Metadata": {
+    "entryPointPosition": {
+      "x": 40,
+      "y": 40
+    },
+    "ActionMetadata": {
+      "a50c71a1-267d-47d4-a8b8-58d37ebc1025": {
+        "position": {
+          "x": 816,
+          "y": -125.6
+        }
+      },
+      "1b7dd22d-0bb1-44d3-801b-0fb5d84fbac8": {
+        "position": {
+          "x": 191.2,
+          "y": 68
+        }
+      },
+      "23906cf4-ed10-440f-b794-ae06d9cc8972": {
+        "position": {
+          "x": 496.8,
+          "y": -100.8
+        },
+        "parameters": {
+          "ViewResource": {
+            "Id": {
+              "displayName": "ClaimScreenPop"
+            }
+          },
+          "InvocationTimeLimitSeconds": {
+            "unit": 60
+          },
+          "ViewData": {
+            "AttributeBar_1759158738694": {
+              "useJson": true
+            },
+            "AppLaunch_1759251462412": {
+              "useJson": true
+            },
+            "Application_1759245472472": {
+              "useJson": true
+            }
+          }
+        }
+      }
+    },
+    "Annotations": [],
+    "name": "screenpop_view",
+    "description": "",
+    "type": "contactFlow",
+    "status": "SAVED",
+    "hash": {}
+  },
+  "Actions": [
+    {
+      "Parameters": {},
+      "Identifier": "a50c71a1-267d-47d4-a8b8-58d37ebc1025",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "FlowLoggingBehavior": "Enabled"
+      },
+      "Identifier": "1b7dd22d-0bb1-44d3-801b-0fb5d84fbac8",
+      "Type": "UpdateFlowLoggingBehavior",
+      "Transitions": {
+        "NextAction": "23906cf4-ed10-440f-b794-ae06d9cc8972"
+      }
+    },
+    {
+      "Parameters": {
+        "ViewResource": {
+          "Id": "${ScreenpopViewArn}"
+        },
+        "InvocationTimeLimitSeconds": "1800",
+        "ViewData": {
+          "AttributeBar_1759158738694": {
+            "Attributes": [
+              {
+                "Value": "$.Attributes.customerFirstName"
+              },
+              {
+                "Value": "$.Attributes.customerLastName"
+              },
+              {
+                "Value": "$.Attributes.contactNumber"
+              },
+              {
+                "Value": "$.Attributes.street"
+              },
+              {
+                "Value": "$.Attributes.city"
+              },
+              {
+                "Value": "$.Attributes.state"
+              },
+              {
+                "Value": "$.Attributes.postalCode"
+              }
+            ]
+          },
+          "AppLaunch_1759251462412": {
+            "Path": "$.Attributes.AppPath"
+          },
+          "Application_1759245472472": {
+            "Path": "$.Attributes.AppPath"
+          }
+        }
+      },
+      "Identifier": "23906cf4-ed10-440f-b794-ae06d9cc8972",
+      "Type": "ShowView",
+      "Transitions": {
+        "NextAction": "a50c71a1-267d-47d4-a8b8-58d37ebc1025",
+        "Errors": [
+          {
+            "NextAction": "a50c71a1-267d-47d4-a8b8-58d37ebc1025",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "a50c71a1-267d-47d4-a8b8-58d37ebc1025",
+            "ErrorType": "NoMatchingError"
+          },
+          {
+            "NextAction": "a50c71a1-267d-47d4-a8b8-58d37ebc1025",
+            "ErrorType": "TimeLimitExceeded"
+          }
+        ]
+      }
+    }
+  ]
+}

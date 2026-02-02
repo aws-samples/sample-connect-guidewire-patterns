@@ -1,0 +1,21 @@
+{
+  "guidewire": {
+    "pc_api_root": "https://your-policy-center.guidewire.net/rest",
+    "cc_api_root": "https://your-claims-center.guidewire.net/rest",
+    "username": "your-username",
+    "password": "your-password"
+  },
+  "aws": {
+    "profile": "default",
+    "region": "us-east-1",
+    "account": null
+  },
+  "connect": {
+    "existing_instance_id": null,
+    "instance_alias": "insurance-connect-2024"
+  },
+  "vpc": {
+    "existing_vpc_id": null,
+    "existing_subnet_ids": []
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "Version": "2019-10-30",
+  "StartAction": "b07053d2-a0c1-4da0-9396-912d991ba58f",
+  "Metadata": {
+    "entryPointPosition": {
+      "x": 40,
+      "y": 40
+    },
+    "ActionMetadata": {
+      "52688d7a-b7a7-45bf-b2dc-bbed505d00c5": {
+        "position": {
+          "x": 760,
+          "y": 380
+        }
+      },
+      "32616d9e-1af4-46cd-ad5c-7e209e592837": {
+        "position": {
+          "x": 760,
+          "y": 380
+        }
+      },
+      "262c88b8-990e-402b-9ab0-8c220a16eb32": {
+        "position": {
+          "x": 760,
+          "y": 380
+        }
+      },
+      "625f9919-0e1e-4622-a052-34aa8c6aaf5c": {
+        "position": {
+          "x": 220,
+          "y": 290
+        }
+      },
+      "410f22ce-2ad4-409f-acee-80235421c6fe": {
+        "position": {
+          "x": 220,
+          "y": 290
+        }
+      },
+      "b07053d2-a0c1-4da0-9396-912d991ba58f": {
+        "position": {
+          "x": 220,
+          "y": 56
+        }
+      },
+      "48ba63e7-755d-4e2c-a337-76e9f7f5f2be": {
+        "position": {
+          "x": 1140,
+          "y": 360
+        }
+      },
+      "5c9db894-6db8-4568-b036-df07c09a3654": {
+        "position": {
+          "x": 495,
+          "y": 87
+        }
+      },
+      "b9950331-ee82-4cba-8a63-3a7def9c0922": {
+        "position": {
+          "x": 766,
+          "y": 107
+        }
+      }
+    },
+    "name": "Guidewire AI Agent Flow",
+    "description": "AI Agent flow for Guidewire policy and claims operations",
+    "type": "contactFlow",
+    "status": "PUBLISHED"
+  },
+  "Actions": [
+    {
+      "Parameters": {
+        "FlowLoggingBehavior": "Enabled"
+      },
+      "Identifier": "b07053d2-a0c1-4da0-9396-912d991ba58f",
+      "Type": "UpdateFlowLoggingBehavior",
+      "Transitions": {
+        "NextAction": "5c9db894-6db8-4568-b036-df07c09a3654"
+      }
+    },
+    {
+      "Parameters": {
+        "TextToSpeechVoice": "Joanna",
+        "TextToSpeechEngine": "Generative",
+        "TextToSpeechStyle": "None"
+      },
+      "Identifier": "5c9db894-6db8-4568-b036-df07c09a3654",
+      "Type": "UpdateContactTextToSpeechVoice",
+      "Transitions": {
+        "NextAction": "b9950331-ee82-4cba-8a63-3a7def9c0922"
+      }
+    },
+    {
+      "Parameters": {
+        "RecordingBehavior": {
+          "RecordedParticipants": [
+            "Agent",
+            "Customer"
+          ],
+          "IVRRecordingBehavior": "Enabled"
+        }
+      },
+      "Identifier": "b9950331-ee82-4cba-8a63-3a7def9c0922",
+      "Type": "UpdateContactRecordingBehavior",
+      "Transitions": {
+        "NextAction": "625f9919-0e1e-4622-a052-34aa8c6aaf5c"
+      }
+    },
+    {
+      "Parameters": {
+        "WisdomAssistantArn": "PLACEHOLDER_ASSISTANT_ARN",
+        "OrchestrationAIAgentConfiguration": {
+          "AgentAssistanceAgentVersionArn": "PLACEHOLDER_AI_AGENT_ARN"
+        }
+      },
+      "Identifier": "625f9919-0e1e-4622-a052-34aa8c6aaf5c",
+      "Type": "CreateWisdomSession",
+      "Transitions": {
+        "NextAction": "410f22ce-2ad4-409f-acee-80235421c6fe",
+        "Errors": [
+          {
+            "NextAction": "52688d7a-b7a7-45bf-b2dc-bbed505d00c5",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "WisdomSessionArn": "$.Wisdom.SessionArn"
+      },
+      "Identifier": "410f22ce-2ad4-409f-acee-80235421c6fe",
+      "Type": "UpdateContactData",
+      "Transitions": {
+        "NextAction": "52688d7a-b7a7-45bf-b2dc-bbed505d00c5",
+        "Errors": [
+          {
+            "NextAction": "52688d7a-b7a7-45bf-b2dc-bbed505d00c5",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "WisdomAssistantArn": "PLACEHOLDER_ASSISTANT_ARN"
+      },
+      "Identifier": "52688d7a-b7a7-45bf-b2dc-bbed505d00c5",
+      "Type": "CreateWisdomSession",
+      "Transitions": {
+        "NextAction": "32616d9e-1af4-46cd-ad5c-7e209e592837",
+        "Errors": [
+          {
+            "NextAction": "48ba63e7-755d-4e2c-a337-76e9f7f5f2be",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "WisdomSessionArn": "$.Wisdom.SessionArn"
+      },
+      "Identifier": "32616d9e-1af4-46cd-ad5c-7e209e592837",
+      "Type": "UpdateContactData",
+      "Transitions": {
+        "NextAction": "262c88b8-990e-402b-9ab0-8c220a16eb32",
+        "Errors": [
+          {
+            "NextAction": "48ba63e7-755d-4e2c-a337-76e9f7f5f2be",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "Thank you for calling. How can I help you with your insurance policy or claim today?",
+        "LexV2Bot": {
+          "AliasArn": "PLACEHOLDER_LEX_BOT_ARN"
+        },
+        "LexSessionAttributes": {
+          "x-amz-lex:q-in-connect:ai-agent-arn": "PLACEHOLDER_AI_AGENT_ARN"
+        }
+      },
+      "Identifier": "262c88b8-990e-402b-9ab0-8c220a16eb32",
+      "Type": "ConnectParticipantWithLexBot",
+      "Transitions": {
+        "NextAction": "48ba63e7-755d-4e2c-a337-76e9f7f5f2be",
+        "Errors": [
+          {
+            "NextAction": "48ba63e7-755d-4e2c-a337-76e9f7f5f2be",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "48ba63e7-755d-4e2c-a337-76e9f7f5f2be",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "48ba63e7-755d-4e2c-a337-76e9f7f5f2be",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    }
+  ]
+}

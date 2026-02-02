@@ -1,0 +1,1002 @@
+{
+  "Version": "2019-10-30",
+  "StartAction": "1b7dd22d-0bb1-44d3-801b-0fb5d84fbac8",
+  "Metadata": {
+    "entryPointPosition": {
+      "x": 40,
+      "y": 40
+    },
+    "ActionMetadata": {
+      "1b7dd22d-0bb1-44d3-801b-0fb5d84fbac8": {
+        "position": {
+          "x": 191.2,
+          "y": 68
+        }
+      },
+      "fb283714-32ff-4e49-8626-bffd77bf360b": {
+        "position": {
+          "x": 1079.2,
+          "y": 260.8
+        },
+        "parameters": {
+          "Attributes": {
+            "customerName": {
+              "useDynamic": true
+            },
+            "policyNumber": {
+              "useDynamic": true
+            },
+            "primaryInsuredId": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicParams": [
+          "customerName",
+          "policyNumber",
+          "primaryInsuredId"
+        ]
+      },
+      "74803ae3-1b3c-4d22-ad79-aba08c943fb3": {
+        "position": {
+          "x": 840.8,
+          "y": -329.6
+        },
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "e723c1f5-ca3a-400c-ad70-0ecfa1b0e790",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "1"
+          }
+        ]
+      },
+      "aee1c30f-5f94-4674-81dd-dd09f7ea5929": {
+        "position": {
+          "x": 1772,
+          "y": -264.8
+        },
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "50d6b010-0056-4e9f-beb3-e7773f116802",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "policy_type"
+          },
+          {
+            "id": "34d99677-90e4-4f8c-b66b-52d47244a2fe",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "policy_number"
+          }
+        ]
+      },
+      "ddd96fb5-9a08-4e85-8430-1f12675052b0": {
+        "position": {
+          "x": 2055.2,
+          "y": -123.2
+        },
+        "parameters": {
+          "LambdaFunctionARN": {
+            "value": "${ElicitSlotLambdaArn}"
+          }
+        },
+        "dynamicMetadata": {
+          "intentName": false,
+          "slotToElicit": false
+        }
+      },
+      "3271ed82-7031-42b0-a02d-207fb51a2b1b": {
+        "position": {
+          "x": 2364,
+          "y": -137.6
+        },
+        "parameters": {
+          "LexV2Bot": {
+            "AliasArn": {
+              "displayName": "InsuranceAlias",
+              "useLexBotDropdown": true,
+              "lexV2BotName": "InsuranceBot"
+            }
+          }
+        },
+        "dynamicMetadata": {
+          "policyNumber": false,
+          "primaryInsuredId": false,
+          "customerFirstName ": false
+        },
+        "useLexBotDropdown": true,
+        "lexV2BotName": "InsuranceBot",
+        "lexV2BotAliasName": "InsuranceAlias",
+        "conditionMetadata": [
+          {
+            "id": "bb4b1612-0eac-48cf-8d24-1815f3d7e8d7",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "ConfirmPolicy"
+          }
+        ]
+      },
+      "407aaf27-452b-47f8-97f4-e200e3fbff58": {
+        "position": {
+          "x": 2667.2,
+          "y": -118.4
+        },
+        "parameters": {
+          "LambdaFunctionARN": {
+            "value": "${PolicyLookupLambdaArn}"
+          },
+          "LambdaInvocationAttributes": {
+            "policy_type": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicMetadata": {
+          "policy_type": true
+        }
+      },
+      "46cd92e8-1c53-40d3-8888-2b55532031a1": {
+        "position": {
+          "x": 2917.6,
+          "y": -16.8
+        },
+        "parameters": {
+          "Attributes": {
+            "customerName": {
+              "useDynamic": true
+            },
+            "policyNumber": {
+              "useDynamic": true
+            },
+            "primaryInsuredId": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicParams": [
+          "customerName",
+          "policyNumber",
+          "primaryInsuredId"
+        ]
+      },
+      "3b26591f-30fc-456e-b3d0-ea45303c3cda": {
+        "position": {
+          "x": 1382.4,
+          "y": -103.2
+        },
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "e704f162-d6e9-4568-a6f8-78918507fa8d",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "same_person"
+          },
+          {
+            "id": "9d931494-545a-4c52-a8ba-fcc4658d1e81",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "different_people"
+          },
+          {
+            "id": "8ff0b73c-6b1d-4901-8de9-18822edf9b15",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "single"
+          }
+        ]
+      },
+      "61400d64-a4f6-40cb-9b36-a00b6e4ea6ff": {
+        "position": {
+          "x": 2068.8,
+          "y": -359.2
+        },
+        "parameters": {
+          "LambdaFunctionARN": {
+            "value": "${ElicitSlotLambdaArn}"
+          }
+        },
+        "dynamicMetadata": {
+          "intentName": false,
+          "slotToElicit": false
+        }
+      },
+      "b9c63935-e8af-454f-9360-e3d800239d27": {
+        "position": {
+          "x": 2671.2,
+          "y": -363.2
+        },
+        "parameters": {
+          "LambdaFunctionARN": {
+            "value": "${PolicyLookupLambdaArn}"
+          },
+          "LambdaInvocationAttributes": {
+            "policy_number": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicMetadata": {
+          "policy_number": true
+        }
+      },
+      "d0c878b0-5fee-4894-9b37-22e9ba72aafe": {
+        "position": {
+          "x": 2380.8,
+          "y": -383.2
+        },
+        "parameters": {
+          "LexV2Bot": {
+            "AliasArn": {
+              "displayName": "InsuranceAlias",
+              "useLexBotDropdown": true,
+              "lexV2BotName": "InsuranceBot"
+            }
+          }
+        },
+        "dynamicMetadata": {
+          "policyNumber": false,
+          "primaryInsuredId": false,
+          "customerFirstName ": false
+        },
+        "useLexBotDropdown": true,
+        "lexV2BotName": "InsuranceBot",
+        "lexV2BotAliasName": "InsuranceAlias",
+        "conditionMetadata": [
+          {
+            "id": "e68833f7-b390-4a5d-904d-77b0255a067f",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "DisambiguatePolicyNumber"
+          }
+        ]
+      },
+      "237466d6-17c0-4b7b-a80d-ade514d0a9be": {
+        "position": {
+          "x": 1464,
+          "y": 238.4
+        },
+        "parameters": {
+          "LambdaFunctionARN": {
+            "value": "${ElicitSlotLambdaArn}"
+          }
+        },
+        "dynamicMetadata": {
+          "intentName": false,
+          "slotToElicit": false
+        }
+      },
+      "e8c594ec-4be3-45be-8568-b743c4d685ab": {
+        "position": {
+          "x": 3110.4,
+          "y": -148.8
+        }
+      },
+      "0345c52f-8fdc-405b-91fd-6cf720b05262": {
+        "position": {
+          "x": 1794.4,
+          "y": 198.4
+        },
+        "parameters": {
+          "LexV2Bot": {
+            "AliasArn": {
+              "displayName": "InsuranceAlias",
+              "useLexBotDropdown": true,
+              "lexV2BotName": "InsuranceBot"
+            }
+          }
+        },
+        "dynamicMetadata": {
+          "policyNumber": false,
+          "primaryInsuredId": false,
+          "customerFirstName ": false
+        },
+        "useLexBotDropdown": true,
+        "lexV2BotName": "InsuranceBot",
+        "lexV2BotAliasName": "InsuranceAlias",
+        "conditionMetadata": [
+          {
+            "id": "ef5b1a82-8a9b-4183-a607-cb30dfe29b37",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "ClaimCollection"
+          }
+        ]
+      },
+      "eab216b8-a7a3-40cf-87b8-c701a3f838ec": {
+        "position": {
+          "x": 2644,
+          "y": 92.8
+        },
+        "parameters": {
+          "LambdaFunctionARN": {
+            "value": "${PolicyLookupLambdaArn}"
+          },
+          "LambdaInvocationAttributes": {
+            "dob": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicMetadata": {
+          "dob": true
+        }
+      },
+      "b52eb37d-b010-48a2-b714-300d2b1933d4": {
+        "position": {
+          "x": 2048.8,
+          "y": 92.8
+        },
+        "parameters": {
+          "LambdaFunctionARN": {
+            "value": "${ElicitSlotLambdaArn}"
+          }
+        },
+        "dynamicMetadata": {
+          "intentName": false,
+          "slotToElicit": false
+        }
+      },
+      "509a7a70-11a3-49fa-aed4-85ccfc5499a8": {
+        "position": {
+          "x": 2368,
+          "y": 82.4
+        },
+        "parameters": {
+          "LexV2Bot": {
+            "AliasArn": {
+              "displayName": "InsuranceAlias",
+              "useLexBotDropdown": true,
+              "lexV2BotName": "InsuranceBot"
+            }
+          }
+        },
+        "useLexBotDropdown": true,
+        "lexV2BotName": "InsuranceBot",
+        "lexV2BotAliasName": "InsuranceAlias",
+        "conditionMetadata": [
+          {
+            "id": "00f1e0f4-b64d-4e42-bea5-8c129695b99c",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "DisambiguateAccounts"
+          }
+        ]
+      },
+      "9e807e8a-1576-4015-8054-c95fd5f94d1b": {
+        "position": {
+          "x": 349.6,
+          "y": 283.2
+        }
+      },
+      "5821b304-c9bb-4c9c-81f0-ba51e142409f": {
+        "position": {
+          "x": 760.8,
+          "y": 57.6
+        },
+        "parameters": {
+          "LambdaFunctionARN": {
+            "value": "${PolicyLookupLambdaArn}"
+          }
+        },
+        "dynamicMetadata": {}
+      },
+      "b680d6dd-29b1-4bb0-ad6e-40ed6f473c96": {
+        "position": {
+          "x": 427.2,
+          "y": -88
+        },
+        "parameters": {
+          "TextToSpeechVoice": {
+            "languageCode": "en-US"
+          }
+        },
+        "overrideConsoleVoice": true
+      },
+      "7b7a82da-6e6e-4f5f-8dc3-a4fff629b1e1": {
+        "position": {
+          "x": 664.8,
+          "y": 296
+        }
+      }
+    },
+    "Annotations": [],
+    "name": "MCS-Demo-Flow-New",
+    "description": "",
+    "type": "contactFlow",
+    "status": "PUBLISHED",
+    "hash": {}
+  },
+  "Actions": [
+    {
+      "Parameters": {
+        "FlowLoggingBehavior": "Enabled"
+      },
+      "Identifier": "1b7dd22d-0bb1-44d3-801b-0fb5d84fbac8",
+      "Type": "UpdateFlowLoggingBehavior",
+      "Transitions": {
+        "NextAction": "9e807e8a-1576-4015-8054-c95fd5f94d1b"
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "customerName": "$.External.customerFirstName",
+          "policyNumber": "$.External.policyNumber",
+          "primaryInsuredId": "$.External.primaryInsuredId"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "fb283714-32ff-4e49-8626-bffd77bf360b",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "74803ae3-1b3c-4d22-ad79-aba08c943fb3",
+        "Errors": [
+          {
+            "NextAction": "74803ae3-1b3c-4d22-ad79-aba08c943fb3",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.multipolicy"
+      },
+      "Identifier": "74803ae3-1b3c-4d22-ad79-aba08c943fb3",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "3b26591f-30fc-456e-b3d0-ea45303c3cda",
+        "Conditions": [
+          {
+            "NextAction": "3b26591f-30fc-456e-b3d0-ea45303c3cda",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "1"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "3b26591f-30fc-456e-b3d0-ea45303c3cda",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.disambiguationMethod"
+      },
+      "Identifier": "aee1c30f-5f94-4674-81dd-dd09f7ea5929",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "ddd96fb5-9a08-4e85-8430-1f12675052b0",
+        "Conditions": [
+          {
+            "NextAction": "ddd96fb5-9a08-4e85-8430-1f12675052b0",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "policy_type"
+              ]
+            }
+          },
+          {
+            "NextAction": "61400d64-a4f6-40cb-9b36-a00b6e4ea6ff",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "policy_number"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "ddd96fb5-9a08-4e85-8430-1f12675052b0",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LambdaFunctionARN": "${ElicitSlotLambdaArn}",
+        "InvocationTimeLimitSeconds": "8",
+        "InvocationType": "SYNCHRONOUS",
+        "LambdaInvocationAttributes": {
+          "intentName": "ConfirmPolicy",
+          "slotToElicit": "PolicyConfirm"
+        },
+        "ResponseValidation": {
+          "ResponseType": "STRING_MAP"
+        }
+      },
+      "Identifier": "ddd96fb5-9a08-4e85-8430-1f12675052b0",
+      "Type": "InvokeLambdaFunction",
+      "Transitions": {
+        "NextAction": "3271ed82-7031-42b0-a02d-207fb51a2b1b",
+        "Errors": [
+          {
+            "NextAction": "3271ed82-7031-42b0-a02d-207fb51a2b1b",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "Hi $.Attributes.customerFirstName, we noticed you have multiple policies with us. Do you mind stating which product you would like to submit a claim for? You can say things like auto or home. ",
+        "LexV2Bot": {
+          "AliasArn": "${LexBotAliasArn}"
+        },
+        "LexSessionAttributes": {
+          "policyNumber": "$.Attributes.policyNumber",
+          "primaryInsuredId": "$.Attributes.primaryInsuredId",
+          "customerFirstName ": "$.Attributes.customerName"
+        }
+      },
+      "Identifier": "3271ed82-7031-42b0-a02d-207fb51a2b1b",
+      "Type": "ConnectParticipantWithLexBot",
+      "Transitions": {
+        "NextAction": "407aaf27-452b-47f8-97f4-e200e3fbff58",
+        "Conditions": [
+          {
+            "NextAction": "407aaf27-452b-47f8-97f4-e200e3fbff58",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ConfirmPolicy"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "407aaf27-452b-47f8-97f4-e200e3fbff58",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "407aaf27-452b-47f8-97f4-e200e3fbff58",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LambdaFunctionARN": "${PolicyLookupLambdaArn}",
+        "InvocationTimeLimitSeconds": "8",
+        "InvocationType": "SYNCHRONOUS",
+        "LambdaInvocationAttributes": {
+          "policy_type": "$.Lex.Slots.PolicyConfirm"
+        },
+        "ResponseValidation": {
+          "ResponseType": "STRING_MAP"
+        }
+      },
+      "Identifier": "407aaf27-452b-47f8-97f4-e200e3fbff58",
+      "Type": "InvokeLambdaFunction",
+      "Transitions": {
+        "NextAction": "46cd92e8-1c53-40d3-8888-2b55532031a1",
+        "Errors": [
+          {
+            "NextAction": "46cd92e8-1c53-40d3-8888-2b55532031a1",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "customerName": "$.External.customerFirstName",
+          "policyNumber": "$.External.policyNumber",
+          "primaryInsuredId": "$.External.primaryInsuredId"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "46cd92e8-1c53-40d3-8888-2b55532031a1",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "237466d6-17c0-4b7b-a80d-ade514d0a9be",
+        "Errors": [
+          {
+            "NextAction": "237466d6-17c0-4b7b-a80d-ade514d0a9be",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.multipleContactScenario"
+      },
+      "Identifier": "3b26591f-30fc-456e-b3d0-ea45303c3cda",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "237466d6-17c0-4b7b-a80d-ade514d0a9be",
+        "Conditions": [
+          {
+            "NextAction": "aee1c30f-5f94-4674-81dd-dd09f7ea5929",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "same_person"
+              ]
+            }
+          },
+          {
+            "NextAction": "b52eb37d-b010-48a2-b714-300d2b1933d4",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "different_people"
+              ]
+            }
+          },
+          {
+            "NextAction": "237466d6-17c0-4b7b-a80d-ade514d0a9be",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "single"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "237466d6-17c0-4b7b-a80d-ade514d0a9be",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LambdaFunctionARN": "${ElicitSlotLambdaArn}",
+        "InvocationTimeLimitSeconds": "8",
+        "InvocationType": "SYNCHRONOUS",
+        "LambdaInvocationAttributes": {
+          "intentName": "DisambiguatePolicyNumber",
+          "slotToElicit": "LastFour"
+        },
+        "ResponseValidation": {
+          "ResponseType": "STRING_MAP"
+        }
+      },
+      "Identifier": "61400d64-a4f6-40cb-9b36-a00b6e4ea6ff",
+      "Type": "InvokeLambdaFunction",
+      "Transitions": {
+        "NextAction": "d0c878b0-5fee-4894-9b37-22e9ba72aafe",
+        "Errors": [
+          {
+            "NextAction": "d0c878b0-5fee-4894-9b37-22e9ba72aafe",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LambdaFunctionARN": "${PolicyLookupLambdaArn}",
+        "InvocationTimeLimitSeconds": "8",
+        "InvocationType": "SYNCHRONOUS",
+        "LambdaInvocationAttributes": {
+          "policy_number": "$.Lex.Slots.LastFour"
+        },
+        "ResponseValidation": {
+          "ResponseType": "STRING_MAP"
+        }
+      },
+      "Identifier": "b9c63935-e8af-454f-9360-e3d800239d27",
+      "Type": "InvokeLambdaFunction",
+      "Transitions": {
+        "NextAction": "46cd92e8-1c53-40d3-8888-2b55532031a1",
+        "Errors": [
+          {
+            "NextAction": "46cd92e8-1c53-40d3-8888-2b55532031a1",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "Hi $.Attributes.customerFirstName, we noticed you have multiple policies of the same type. Please provide the last 4 digits of your policy number.",
+        "LexV2Bot": {
+          "AliasArn": "${LexBotAliasArn}"
+        },
+        "LexSessionAttributes": {
+          "policyNumber": "$.Attributes.policyNumber",
+          "primaryInsuredId": "$.Attributes.primaryInsuredId",
+          "customerFirstName ": "$.Attributes.customerName"
+        }
+      },
+      "Identifier": "d0c878b0-5fee-4894-9b37-22e9ba72aafe",
+      "Type": "ConnectParticipantWithLexBot",
+      "Transitions": {
+        "NextAction": "b9c63935-e8af-454f-9360-e3d800239d27",
+        "Conditions": [
+          {
+            "NextAction": "b9c63935-e8af-454f-9360-e3d800239d27",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "DisambiguatePolicyNumber"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "b9c63935-e8af-454f-9360-e3d800239d27",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "b9c63935-e8af-454f-9360-e3d800239d27",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LambdaFunctionARN": "${ElicitSlotLambdaArn}",
+        "InvocationTimeLimitSeconds": "8",
+        "InvocationType": "SYNCHRONOUS",
+        "LambdaInvocationAttributes": {
+          "intentName": "ClaimCollection",
+          "slotToElicit": "WhatHappened"
+        },
+        "ResponseValidation": {
+          "ResponseType": "STRING_MAP"
+        }
+      },
+      "Identifier": "237466d6-17c0-4b7b-a80d-ade514d0a9be",
+      "Type": "InvokeLambdaFunction",
+      "Transitions": {
+        "NextAction": "0345c52f-8fdc-405b-91fd-6cf720b05262",
+        "Errors": [
+          {
+            "NextAction": "0345c52f-8fdc-405b-91fd-6cf720b05262",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "e8c594ec-4be3-45be-8568-b743c4d685ab",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "Text": "Hi Joe, we're sorry to hear you have to submit a claim but we are hear to help. We see you have a homeowner policy with $.Attributes.policyNumber. Can you please describe the incident?",
+        "LexV2Bot": {
+          "AliasArn": "${LexBotAliasArn}"
+        },
+        "LexSessionAttributes": {
+          "policyNumber": "$.Attributes.policyNumber",
+          "primaryInsuredId": "$.Attributes.primaryInsuredId",
+          "customerFirstName ": "$.Attributes.customerName"
+        }
+      },
+      "Identifier": "0345c52f-8fdc-405b-91fd-6cf720b05262",
+      "Type": "ConnectParticipantWithLexBot",
+      "Transitions": {
+        "NextAction": "e8c594ec-4be3-45be-8568-b743c4d685ab",
+        "Conditions": [
+          {
+            "NextAction": "e8c594ec-4be3-45be-8568-b743c4d685ab",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ClaimCollection"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "e8c594ec-4be3-45be-8568-b743c4d685ab",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "e8c594ec-4be3-45be-8568-b743c4d685ab",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LambdaFunctionARN": "${PolicyLookupLambdaArn}",
+        "InvocationTimeLimitSeconds": "8",
+        "InvocationType": "SYNCHRONOUS",
+        "LambdaInvocationAttributes": {
+          "dob": "$.Lex.Slots.DOB"
+        },
+        "ResponseValidation": {
+          "ResponseType": "STRING_MAP"
+        }
+      },
+      "Identifier": "eab216b8-a7a3-40cf-87b8-c701a3f838ec",
+      "Type": "InvokeLambdaFunction",
+      "Transitions": {
+        "NextAction": "46cd92e8-1c53-40d3-8888-2b55532031a1",
+        "Errors": [
+          {
+            "NextAction": "46cd92e8-1c53-40d3-8888-2b55532031a1",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LambdaFunctionARN": "${ElicitSlotLambdaArn}",
+        "InvocationTimeLimitSeconds": "8",
+        "InvocationType": "SYNCHRONOUS",
+        "LambdaInvocationAttributes": {
+          "intentName": "DisambiguateAccounts",
+          "slotToElicit": "DOB"
+        },
+        "ResponseValidation": {
+          "ResponseType": "STRING_MAP"
+        }
+      },
+      "Identifier": "b52eb37d-b010-48a2-b714-300d2b1933d4",
+      "Type": "InvokeLambdaFunction",
+      "Transitions": {
+        "NextAction": "509a7a70-11a3-49fa-aed4-85ccfc5499a8",
+        "Errors": [
+          {
+            "NextAction": "509a7a70-11a3-49fa-aed4-85ccfc5499a8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "When we tried to pull your account with the number you are calling from we noticed multiple policies are associated to this number. Can you please provide your date of birth to help look up your account? ",
+        "LexV2Bot": {
+          "AliasArn": "${LexBotAliasArn}"
+        }
+      },
+      "Identifier": "509a7a70-11a3-49fa-aed4-85ccfc5499a8",
+      "Type": "ConnectParticipantWithLexBot",
+      "Transitions": {
+        "NextAction": "eab216b8-a7a3-40cf-87b8-c701a3f838ec",
+        "Conditions": [
+          {
+            "NextAction": "eab216b8-a7a3-40cf-87b8-c701a3f838ec",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "DisambiguateAccounts"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "eab216b8-a7a3-40cf-87b8-c701a3f838ec",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "eab216b8-a7a3-40cf-87b8-c701a3f838ec",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "RecordingBehavior": {
+          "RecordedParticipants": [],
+          "IVRRecordingBehavior": "Enabled"
+        }
+      },
+      "Identifier": "9e807e8a-1576-4015-8054-c95fd5f94d1b",
+      "Type": "UpdateContactRecordingBehavior",
+      "Transitions": {
+        "NextAction": "b680d6dd-29b1-4bb0-ad6e-40ed6f473c96"
+      }
+    },
+    {
+      "Parameters": {
+        "LambdaFunctionARN": "${PolicyLookupLambdaArn}",
+        "InvocationTimeLimitSeconds": "8",
+        "InvocationType": "SYNCHRONOUS",
+        "ResponseValidation": {
+          "ResponseType": "STRING_MAP"
+        }
+      },
+      "Identifier": "5821b304-c9bb-4c9c-81f0-ba51e142409f",
+      "Type": "InvokeLambdaFunction",
+      "Transitions": {
+        "NextAction": "fb283714-32ff-4e49-8626-bffd77bf360b",
+        "Errors": [
+          {
+            "NextAction": "74803ae3-1b3c-4d22-ad79-aba08c943fb3",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "TextToSpeechVoice": "Joanna",
+        "TextToSpeechEngine": "Generative",
+        "TextToSpeechStyle": "None"
+      },
+      "Identifier": "b680d6dd-29b1-4bb0-ad6e-40ed6f473c96",
+      "Type": "UpdateContactTextToSpeechVoice",
+      "Transitions": {
+        "NextAction": "7b7a82da-6e6e-4f5f-8dc3-a4fff629b1e1",
+        "Errors": [
+          {
+            "NextAction": "7b7a82da-6e6e-4f5f-8dc3-a4fff629b1e1",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "Thanks for calling Rufus Insurance Claims Line, please give us one moment to pull up your account. "
+      },
+      "Identifier": "7b7a82da-6e6e-4f5f-8dc3-a4fff629b1e1",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "5821b304-c9bb-4c9c-81f0-ba51e142409f",
+        "Errors": [
+          {
+            "NextAction": "5821b304-c9bb-4c9c-81f0-ba51e142409f",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    }
+  ]
+}
